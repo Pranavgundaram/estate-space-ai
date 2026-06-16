@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: #f7f7f7; }
+.mapboxgl-popup-content { border-radius: 12px; padding: 12px; }

@@ -1,0 +1,35 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Backend secrets
+backend/.env
+.env
+
+# Frontend secrets
+frontend/.env.local
+frontend/.env
+
+# Frontend build files
+frontend/.next/
+frontend/node_modules/
+frontend/out/
+
+# Backend cache
+backend/cache/
+cache/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
